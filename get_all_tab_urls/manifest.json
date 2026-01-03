@@ -1,0 +1,25 @@
+{
+
+    "manifest_version": 3,
+
+    "name": "Get Tabs URL",
+
+    "version": "1.0",
+
+    "background": {
+      "service_worker": "background.js"
+    },
+
+    "permissions": [
+        "tabs",
+        "clipboardRead",
+        "clipboardWrite"
+      ],
+
+    "action": {
+      "default_icon": "icon.png"
+    },
+
+    "host_permissions": ["<all_urls>"]
+
+  }
